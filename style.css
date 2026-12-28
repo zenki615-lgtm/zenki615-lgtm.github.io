@@ -317,3 +317,23 @@ a { color: inherit; }
 .songs dt { color: var(--ink-soft); }
 .songs dd { margin: 0; }
 @media (max-width: 640px) { .songs div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* 開頭：只留名稱與一句話，服務項目緊接在下面 */
+.intro { padding: clamp(28px, 4vw, 56px) var(--pad) 0; max-width: calc(46em + var(--pad) * 2); }
+.intro h1 { margin: 0 0 10px; font-family: var(--kai); font-weight: 700; font-size: clamp(36px, 5.4vw, 72px); line-height: 1.15; }
+.intro p { margin: 0; color: var(--ink-soft); font-size: clamp(16px, 1.4vw, 19px); }
+.band-first { padding-top: clamp(28px, 3.5vw, 48px); }
+
+/* 音樂：一排小卡，左右拉 */
+.rail-mini { grid-auto-columns: 130px; gap: 12px; }
+.rail-mini .card-title { font-size: 13px; }
+.rail-mini .card-meta { font-size: 12px; }
+.rail-mini .play-icon { width: 30px; height: 30px; left: 8px; bottom: 8px; }
+.rail-mini .play-icon::after { left: 11px; top: 8px; border-left-width: 10px; border-top-width: 7px; border-bottom-width: 7px; }
+@media (max-width: 640px) {
+  .intro { padding: 22px 20px 0; }
+  .intro h1 { font-size: 34px; }
+  .band-first { padding-top: 22px; }
+  .rail-mini { grid-auto-columns: 30vw; gap: 10px; }
+  .rail-mini .card-meta { display: none; }
+}

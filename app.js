@@ -68,7 +68,7 @@ function fill(targetId, list, vertical) {
 }
 
 fill("rail-products", PRODUCTS, true);
-fill("grid-music", MUSIC_SHORT.slice(0, 4), true);
+fill("grid-music", MUSIC_SHORT, true);
 fill("grid-reports", REPORTS, false);
 fill("grid-drama", DRAMA, false);
 
