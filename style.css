@@ -337,3 +337,10 @@ a { color: inherit; }
   .rail-mini { grid-auto-columns: 30vw; gap: 10px; }
   .rail-mini .card-meta { display: none; }
 }
+
+/* 海外貿易平台、頁尾信箱 */
+.plat-note-top { margin: 0 0 12px; }
+.more-trade { margin-top: 0; }
+.foot-mail { flex-basis: 100%; margin: 6px 0 0; font-size: 17px; }
+.foot-mail a { font-weight: 700; }
+.foot { flex-wrap: wrap; }
