@@ -51,8 +51,10 @@ a { color: inherit; }
   background: rgba(237, 241, 238, .94);
   border-bottom: 1px solid rgba(22, 35, 59, .14);
 }
-.mark { text-decoration: none; }
-.top nav { display: flex; gap: clamp(12px, 2.4vw, 30px); overflow-x: auto; }
+.mark { text-decoration: none; flex: none; }
+.seal { white-space: nowrap; flex: none; }
+.top nav { display: flex; gap: clamp(12px, 2.4vw, 30px); overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.top nav::-webkit-scrollbar { display: none; }
 .top nav a { text-decoration: none; font-size: 15px; white-space: nowrap; padding: 6px 0; }
 .top nav a:hover { color: var(--seal); }
 
