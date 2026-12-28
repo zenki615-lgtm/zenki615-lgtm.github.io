@@ -68,7 +68,7 @@ function fill(targetId, list, vertical) {
 }
 
 fill("rail-products", PRODUCTS, true);
-fill("grid-music", MUSIC_SHORT, true);
+fill("grid-music", MUSIC_SHORT.slice(0, 4), true);
 
 const rank = document.getElementById("rank-hits");
 HITS.forEach(function (it) {
