@@ -55,7 +55,7 @@ function card(item, vertical) {
   t.textContent = item.title;
   const m = document.createElement("span");
   m.className = "card-meta";
-  m.textContent = (item.tag ? item.tag + "　" : "") + "觀看 " + item.views;
+  m.textContent = (item.tag || "") + (item.tag && item.views ? "　" : "") + (item.views ? "觀看 " + item.views : "");
   cap.appendChild(t);
   cap.appendChild(m);
   fig.appendChild(cap);
@@ -69,6 +69,8 @@ function fill(targetId, list, vertical) {
 
 fill("rail-products", PRODUCTS, true);
 fill("grid-music", MUSIC_SHORT.slice(0, 4), true);
+fill("grid-reports", REPORTS, false);
+fill("grid-drama", DRAMA, false);
 
 const rank = document.getElementById("rank-hits");
 HITS.forEach(function (it) {

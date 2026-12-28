@@ -291,3 +291,29 @@ a { color: inherit; }
   .chtop { grid-template-columns: 1fr; gap: 24px; }
   .chtop-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 }
+/* 服務四項 */
+.svc-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.svc-4 h3 { font-size: clamp(24px, 2.3vw, 32px); }
+.svc-4 article { padding-right: 22px; }
+.svc-4 article + article { padding-left: 22px; }
+@media (max-width: 980px) {
+  .svc-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .svc-4 article:nth-child(3) { padding-left: 0; border-left: 0; }
+  .svc-4 article:nth-child(n+3) { border-top: 1px solid rgba(22, 35, 59, .2); }
+}
+@media (max-width: 640px) {
+  .svc-4 { grid-template-columns: 1fr; }
+  .svc-4 article, .svc-4 article + article { padding: 22px 0; }
+}
+
+/* 橫式影片三欄 */
+.three-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 20px; }
+@media (max-width: 980px) { .three-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .three-grid { grid-template-columns: 1fr; gap: 20px; } }
+
+/* 音樂作品清單 */
+.songs { margin: 22px 0 0; display: grid; gap: 10px; max-width: 46em; font-size: 15px; }
+.songs div { display: grid; grid-template-columns: 9em 1fr; gap: 12px; }
+.songs dt { color: var(--ink-soft); }
+.songs dd { margin: 0; }
+@media (max-width: 640px) { .songs div { grid-template-columns: 1fr; gap: 2px; } }

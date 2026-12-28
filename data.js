@@ -21,6 +21,7 @@ const MUSIC_WIDE = [
 const MUSIC_SHORT = [
   { id: "RT8oxH3mcSQ", title: "藏不住的紈絝｜七步成詩？坐著就行", tag: "穿越古風", views: "6,222" },
   { id: "zz0Ir9Wy03k", title: "逆天改名｜改不了命我就改個名", tag: "主題曲", views: "1,135" },
+  { id: "Pp6qjdbX9r4", title: "月下を駆ける｜水調歌頭日文歌唱", tag: "日文", views: "225" },
   { id: "So-f3X2XKfE", title: "月圓，人遠｜越想靠近越安靜", tag: "中秋抒情", views: "528" },
   { id: "UswAAGJqcgg", title: "把鐵煉成鋼｜一錘一錘，敲出明日", tag: "劇情音樂", views: "376" },
   { id: "6763N8KZ464", title: "辛棄疾《賀新郎》古戰場空拍", tag: "中日字幕", views: "332" },
@@ -48,4 +49,20 @@ const CH_TOP = [
     { id: "N8sTd54X0Fc", title: "好市多會員費，為什麼不能全當淨利？", views: "854" },
     { id: "Y00YeUfxLXI", title: "大樹藥局營收增加，營業利益為何反向？", views: "617" }
   ]}
+];
+// 專題、產業、市場報告：三個頻道各兩支
+const REPORTS = [
+  { id: "rN-5x0NBJbQ", title: "輝達歷代顯卡比較｜從 GeForce 256 到 RTX 50 系列", tag: "逆天改名　產業專題" },
+  { id: "XGA_H3_HjnA", title: "鬱金香狂熱｜1637 荷蘭投機熱潮與合約爭議", tag: "逆天改名　歷史專題" },
+  { id: "tf-OsQu0AIQ", title: "台灣壽險為何換招牌？ING 安泰、南山、保誠四案一次看", tag: "偉倫超神大師　產業報告" },
+  { id: "XsVCeiwjZbI", title: "市場利率升了多少？資金需求增加的原因一次看", tag: "偉倫超神大師　市場分析" },
+  { id: "0neoay7QkmU", title: "好市多靠會員費賺錢？看懂商品、周轉與續卡的生意", tag: "打不贏就加入　產業報告" },
+  { id: "WM-HLTHVR3c", title: "燦坤、全國電子靠什麼留客？價格之外的安裝與售後", tag: "打不贏就加入　市場分析" }
+];
+
+// 寫實劇情短片（打不贏就加入）
+const DRAMA = [
+  { id: "MTSoZmgIMGA", title: "留一盞燈｜再晚，也有人等你", tag: "六分鐘台灣寫實短片" },
+  { id: "o1cOJgu3NQg", title: "回廠｜他要修的，不只是車", tag: "六分鐘犯罪懸疑短片" },
+  { id: "bscdEykI-cY", title: "徐福東渡｜第 1 至 10 集合輯", tag: "古裝連續短劇" }
 ];
