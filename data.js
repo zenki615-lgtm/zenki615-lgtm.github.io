@@ -37,3 +37,15 @@ const HITS = [
   { id: "44UdMIPOVi8", title: "小象陷進泥水，象媽媽就在旁邊", views: "1,544" },
   { id: "5H5CtVDBzIQ", title: "賽鴿的一生｜45 秒飛越台灣山海", views: "832" }
 ];
+
+// 另外兩個頻道各自觀看數最高的兩支（2026-12-28）
+const CH_TOP = [
+  { channel: "偉倫超神大師", items: [
+    { id: "2JKRmK1k5b8", title: "國民年金、社福津貼調高！月底補差額，誰能領？", views: "4,714" },
+    { id: "fzJpnEFJLyA", title: "台幣變弱誰受傷、誰得利？看懂匯率影響", views: "1,361" }
+  ]},
+  { channel: "打不贏就加入", items: [
+    { id: "N8sTd54X0Fc", title: "好市多會員費，為什麼不能全當淨利？", views: "854" },
+    { id: "Y00YeUfxLXI", title: "大樹藥局營收增加，營業利益為何反向？", views: "617" }
+  ]}
+];

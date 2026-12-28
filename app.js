@@ -94,4 +94,22 @@ HITS.forEach(function (it) {
   rank.appendChild(li);
 });
 
+const chTop = document.getElementById("ch-top");
+CH_TOP.forEach(function (ch) {
+  const group = document.createElement("div");
+  group.className = "chtop-group";
+  const name = document.createElement("h4");
+  name.textContent = ch.channel;
+  group.appendChild(name);
+  const row = document.createElement("div");
+  row.className = "chtop-row";
+  ch.items.forEach(function (it, i) {
+    const c = card({ id: it.id, title: it.title, tag: "第 " + (i + 1) + " 名", views: it.views }, true);
+    row.appendChild(c);
+  });
+  group.appendChild(row);
+  chTop.appendChild(group);
+});
+
 document.querySelectorAll(".clip").forEach(mountClip);
+
