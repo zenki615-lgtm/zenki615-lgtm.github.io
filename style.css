@@ -268,3 +268,9 @@ a { color: inherit; }
   .mini .play-icon { width: 24px; height: 24px; left: 6px; bottom: 6px; }
   .mini .play-icon::after { left: 9px; top: 7px; border-left-width: 8px; border-top-width: 5px; border-bottom-width: 5px; }
 }
+/* 額外曝光平台：一排文字連結 */
+.more { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: 15px; }
+.more-label { color: var(--ink-soft); margin-right: 6px; }
+.more a { text-decoration: none; background: var(--white); border-radius: 999px; padding: 6px 16px; font-weight: 500; }
+.more a:hover { color: var(--seal); }
+@media (max-width: 640px) { .more-label { flex-basis: 100%; } }
