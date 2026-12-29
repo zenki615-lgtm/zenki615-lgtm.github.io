@@ -344,3 +344,30 @@ a { color: inherit; }
 .foot-mail { flex-basis: 100%; margin: 6px 0 0; font-size: 17px; }
 .foot-mail a { font-weight: 700; }
 .foot { flex-wrap: wrap; }
+
+/* 關於 AI 地平線 */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.about-text p{margin:0 0 18px;line-height:1.9;max-width:34em}
+.about-facts{margin:0 0 20px;display:grid;gap:8px}
+.about-facts div{display:flex;gap:14px;border-bottom:1px solid rgba(22,35,59,.14);padding-bottom:8px}
+.about-facts dt{color:#55627A;min-width:5em}
+.about-facts dd{margin:0;font-weight:500}
+.about-go{display:inline-block;padding:10px 18px;border:1.5px solid #16233B;border-radius:999px;color:#16233B;text-decoration:none;font-weight:500}
+.about-go:hover,.about-go:focus-visible{background:#16233B;color:#EDF1EE}
+.about-post{display:block;background:#DCE5E1;border-left:4px solid #C4301C;padding:22px 24px;color:#16233B;text-decoration:none}
+.about-post-tag{display:block;color:#C4301C;font-size:.9rem;font-weight:700;margin-bottom:10px}
+.about-post-body{margin:0 0 14px;font-family:var(--kai);font-size:1.35rem;line-height:1.7}
+.about-post-meta{color:#55627A;font-size:.9rem}
+.about-post:hover .about-post-body,.about-post:focus-visible .about-post-body{text-decoration:underline}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:20px}.about-post-body{font-size:1.2rem}}
+
+/* 三頻道影片合計 */
+.tally{display:grid;grid-template-columns:auto 1fr;gap:18px 36px;align-items:center;margin:26px 0 8px;padding:22px 24px;background:#EDF1EE;border-top:3px solid #16233B}
+.tally-total b{display:block;font-family:var(--kai);font-size:3.2rem;line-height:1;color:#C4301C}
+.tally-total span{display:block;margin-top:8px;color:#55627A;font-size:.92rem}
+.tally-cats{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tally-cats div{border-left:2px solid rgba(22,35,59,.2);padding-left:12px}
+.tally-cats dt{color:#55627A;font-size:.92rem}
+.tally-cats dd{margin:4px 0 0;font-size:1.3rem;font-weight:700;color:#16233B}
+.tally-note{grid-column:1/-1;margin:0;color:#55627A;font-size:.86rem;line-height:1.7}
+@media (max-width:760px){.tally{grid-template-columns:1fr;padding:18px 16px}.tally-cats{grid-template-columns:repeat(2,1fr)}}
