@@ -386,3 +386,5 @@ a { color: inherit; }
 /* FB 格內的最高聲量貼文 */
 .plat-post { margin: 0 0 18px; padding: 10px 12px; background: var(--tint); border-left: 3px solid var(--seal); font-family: var(--kai); font-size: 16px; line-height: 1.6; }
 .plat-post span { display: block; font-family: inherit; font-size: 13px; color: var(--ink-soft); margin-bottom: 4px; }
+/* 各平台首頁名片截圖 */
+.plat-shot { display: block; width: 100%; height: auto; border-radius: 8px; margin: 0 0 16px; }
