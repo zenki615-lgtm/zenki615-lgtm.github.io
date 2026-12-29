@@ -371,3 +371,15 @@ a { color: inherit; }
 .tally-cats dd{margin:4px 0 0;font-size:1.3rem;font-weight:700;color:#16233B}
 .tally-note{grid-column:1/-1;margin:0;color:#55627A;font-size:.86rem;line-height:1.7}
 @media (max-width:760px){.tally{grid-template-columns:1fr;padding:18px 16px}.tally-cats{grid-template-columns:repeat(2,1fr)}}
+
+/* 小遊戲 */
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.game-card{display:block;background:#EDF1EE;border-top:3px solid #16233B;padding:24px;color:#16233B;text-decoration:none}
+.game-card h3{margin:0 0 4px;font-family:var(--kai);font-size:1.6rem}
+.game-kind{margin:0 0 12px;color:#C4301C;font-weight:700;font-size:.92rem}
+.game-card p{line-height:1.8}
+.game-card p:not(.game-kind){margin:0 0 18px;color:#16233B}
+.game-go{display:inline-block;padding:9px 18px;border:1.5px solid #16233B;border-radius:999px;font-weight:500}
+.game-card:hover .game-go,.game-card:focus-visible .game-go{background:#16233B;color:#EDF1EE}
+.game-note{display:block;margin-top:10px;color:#55627A;font-size:.86rem}
+@media (max-width:760px){.games{grid-template-columns:1fr}}
